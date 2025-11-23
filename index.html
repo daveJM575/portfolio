@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            color: #e5e2e2;
+            position: justify;
+        }
+
+        header {
+            background: #000000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #000000;    
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffdd57;
+        }
+
+        .section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #000000;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .profile {
+            display: flex;
+            justify-content: center;
+            padding-top: 45px;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 50%;
+
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill {
+            padding: 15px;
+            background: #787575;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #fff;
+            margin-top: 50px;
+        }
+
+        #about{
+            background-color: #222;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="profile">
+        <img src="https://scontent.fpag2-1.fna.fbcdn.net/v/t39.30808-1/441352326_3770026563242506_113137896111473615_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&ccb=1-7&_nc_sid=e99d92&_nc_ohc=QVSExvjAkTYQ7kNvwGEFkAD&_nc_oc=AdlnpDENFIMrZuvAZVLoQ1zaoLdJU68BccbO_sJ8yqAkABtF4T17GFmMp92r-5dAI-k&_nc_zt=24&_nc_ht=scontent.fpag2-1.fna&_nc_gid=1FvDk2jkG2Atoo6vpJrUbQ&oh=00_AfgEr514PTBgvwwTXSmrZi_8rcuJmpnELfMdjn2mBn0YkQ&oe=6928AD8B">
+        </div>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>Dave Joram Mancenido is an 18-year-old 1st year undergraduate of Manuel S. Enverga University. under the College of Computing and Multimedia Studies. 
+
+            he is pursuing Bachelor of Science in Computer Science specialized in Software Engineer. an enthusiast with a strong interest in technology, programming, and problem-solving.
+            
+            
+            he is passionate at working on projects that involve coding, data, and innovative solutions to real-world challenges.
+            
+            he is ready to keep expanding his skills in computer science, from software development to exploring emerging fields like artificial intelligence and cybersecurity. 
+            
+            </p>
+    </section>
+
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Python</div>
+            <div class="skill">Git</div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Email: <strong>davejoram.mancenido@gmail.com</strong></p>
+        <p>Facebook: <a href="#">https://www.facebook.com/dave.joram.mancenido</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; Dave Joram Mancenido Portfolio</p>
+    </footer>
+</body>
+</html>
